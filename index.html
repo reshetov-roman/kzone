@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>LK_Table</title>
+</head>
+<body>
+
+  
+
+<div class="prime-table" id="table-root">
+  <div class="container">
+    <!--General hat -->
+    <div class="prime-table__header">
+      <div class="prime-table__back">
+        <span class="prime-table__back-btn">Бонусы</span>
+        <img class="prime-table__back-prompt" data-open-js src="/img/icon/icon_prompt.svg" alt="icon">
+      </div>
+      <div class="prime-table__headline" id="prime-table-headline">
+        <!-- Headline content is rendered dynamically via JavaScript -->
+      </div>
+    </div>
+    <!-- Progress bar block: Single -->
+    <div class="prime-table__levels-wrapper">
+        <!-- ---------mobile slider--Nav-bar -->
+        <div class="prime-table__mobile-slider" data-slider-mob-js>
+          <!-- BEGIN Mobile-Header -->
+          <div class="prime-table__levels">
+            <div class="prime-table__levels-header" id="prime-levels-header-mobile">
+              <!-- Content rendered via JS -->
+            </div>
+          </div>
+          <!-- END Mobile-Header -->
+          <div class="slide-mobile__render" id="slide-mobile-render">
+            <!-- Content rendered via JS -->
+          </div>
+        </div>
+        <!-- ---------mobile slider end -->
+
+        <!-- BEGIN desktop-ProgressBar -->
+        <div class="prime-table__desktop" id="prime-table-desktop">
+          <!-- Main container for desktop version; content is rendered dynamically via JavaScript -->
+          <div class="prime-table__levels prime-table__levels--hidden">
+              <div class="prime-table__levels-header" id="prime-levels-header-desktop">
+                <!-- Header for desktop levels; content is rendered dynamically via JavaScript -->
+              </div>
+          </div>
+          <div class="prime-table__levels-desktop">
+            <div class="prime-table__levels-progress-bar" id="prime-levels-progress">
+              <!-- This block is populated dynamically via JavaScript -->
+            </div>
+            <div class="prime-table__levels-details" id="prime-levels-details">
+              <!-- Content is rendered via JavaScript -->
+            </div>
+          </div>
+        </div>
+        <!-- END desktop-ProgressBar -->
+    </div>
+
+    <!-- История операций: Страница бонусы ----Это уже будет другой метод... -->
+    <div class="prime-table__transaction" id="prime-table-transaction">
+      <!-- История операций: шапка -->
+      <div class="prime-table__transaction-header">
+        <strong class="prime-table__transaction-title">История операции</strong>
+        <div class="prime-table__transaction-select">
+          <div class="prime-table__transaction-select-current">
+            <span class="prime-table__transaction-select-value">2025</span>
+          </div>
+
+          <div class="prime-table__transaction-select-dropdown">
+            <div class="prime-table__transaction-select-scroll">
+              <span class="prime-table__transaction-select-option" data-value="2025">2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- История операций: Фильтра -->
+      <div class="prime-table__filters">
+        <button type="button" class="prime-table__filters-value">Все</button>
+        <button type="button" class="prime-table__filters-value prime-table__filters-value--europharma">Europharma</button>
+      </div>
+      <!-- История операций: Список операций -->
+      <ul class="prime-table__list">
+        <li class="prime-table__list-title">Октябрь 2025</li>
+        <li class="prime-table__list-line">
+          <div class="prime-table__list-wrapper">
+            <div class="prime-table__list-icon">
+              <img src="img/icon/te_222o.svg" alt="">
+            </div>
+            <div class="prime-table__list-info">
+              <span class="prime-table__list-date">15 сентября в 22:00</span>
+              <span class="prime-table__list-name">МЕЛОМАН-MARWIN на Гоголя (Grand)</span>
+              <div class="prime-table__list-sums">
+                <span class="prime-table__list-sum-principal">+15 200</span>
+                <span class="prime-table__list-sum-bonus">-15 200</span>
+              </div>
+            </div>
+          </div>
+          <div class="prime-table__list-status">Выполнен</div>
+        </li>
+        <li class="prime-table__list-button">
+          <button type="button">Показать еще</button>
+        </li>
+      </ul>
+    </div>
+    <!-- История операций вернуться на старниу бонусы: Страница Prime -->
+    <div class="prime-table__button-history">
+      <a href="#"><span>История операций</span></a>
+    </div>
+    <!-- Уровни привилегии: Страница Prime -->
+    <div class="prime-table__privileges">
+      <strong class="prime-table__privileges-title">Уровни привилегии:</strong>
+      <!-- Уровни привилегии - Выбираем активные: Страница Prime -->
+      <ul class="prime-table__privileges-levels">
+        <li class="prime-table__privileges-level">
+          <div class="prime-table__privileges-header">
+            <span class="prime-table__privileges-name prime-table__privileges-name--bronze">Бронзовый уровень</span>
+            <span class="prime-table__privileges-current">ваш уровень</span>
+          </div>
+          <div class="prime-table__privileges-footer">
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-limit">лимит накопление 50 000</span>
+          </div>
+        </li>
+        <li class="prime-table__privileges-level">
+          <div class="prime-table__privileges-header">
+            <span class="prime-table__privileges-name prime-table__privileges-name--silver">Серебряный уровень</span>
+            <span class="prime-table__privileges-current">ваш уровень</span>
+          </div>
+          <div class="prime-table__privileges-footer">
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-limit">лимит накопление 50 000</span>
+          </div>
+        </li>
+        <li class="prime-table__privileges-level">
+          <div class="prime-table__privileges-header">
+            <span class="prime-table__privileges-name prime-table__privileges-name--gold">Золотой уровень</span>
+            <span class="prime-table__privileges-current">ваш уровень</span>
+          </div>
+          <div class="prime-table__privileges-footer">
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-limit">лимит накопление 50 000</span>
+          </div>
+        </li>
+        <li class="prime-table__privileges-level">
+          <div class="prime-table__privileges-header">
+            <span class="prime-table__privileges-name prime-table__privileges-name--platinum">Платиновый уровень</span>
+            <span class="prime-table__privileges-current">ваш уровень</span>
+          </div>
+          <div class="prime-table__privileges-footer">
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-item">кешбэк 10%</span>
+            <span class="prime-table__privileges-limit">лимит накопление 50 000</span>
+          </div>
+        </li>
+      </ul>
+      <!-- Начало -Попап Prime -->
+      <div class="prime-popup" id="prime-popup-init">
+        <div class="prime-popup__overlay"></div>
+        <div class="prime-popup__content">
+            <!-- Начало SECTION -->
+            <ul class="prime-popup__body">
+                <li class="prime-popup__close" data-popup-close-js>✕</li>
+                <li class="prime-popup__title">О программе Prime</li>
+                <li class="prime-popup__section">
+                    <p class="prime-popup__text">
+                    Программа лояльности <b>Prime</b> действует во всех магазинах <b>MARWIN</b>, <b>МЕЛОМАН</b>, а также в аптеке <b>Europharma</b>.
+                    </p>
+                    <br />
+                    <p class="prime-popup__text">
+                    Теперь это единая объединённая система лояльности — вы можете копить и тратить бонусы в любой из этих сетей, без ограничений.
+                    </p>
+                    <p class="prime-popup__text">
+                    Мы объединили программы, чтобы сделать ваши покупки ещё удобнее и выгоднее.
+                    </p>
+                    <p class="prime-popup__text">
+                    Prime включает 4 уровня: <b>Бронзовый</b>, <b>Серебряный</b>, <b>Золотой</b> и <b>Платиновый</b>. Каждый уровень имеет свой процент кешбэка, лимит накопления бонусов и дополнительные преимущества.
+                    </p>
+                </li>
+                <li class="prime-popup__section">
+                    <h3 class="prime-popup__subtitle">Бронзовый уровень</h3>
+                    <ul class="prime-popup__list">
+                        <li class="prime-popup__list-item">Кешбэк: 10%</li>
+                        <li class="prime-popup__list-item">Лимит накопления: 50 000 бонусов</li>
+                        <li class="prime-popup__list-item">Стартовый уровень программы.</li>
+                    </ul>
+                </li>
+                <li class="prime-popup__section">
+                    <h3 class="prime-popup__subtitle">Серебряный уровень</h3>
+                    <ul class="prime-popup__list">
+                        <li class="prime-popup__list-item">Кешбэк: 13%</li>
+                        <li class="prime-popup__list-item">Лимит накопления: 75 000 бонусов</li>
+                        <li class="prime-popup__list-item">Дополнительно: персональные акции и улучшенные предложения.</li>
+                    </ul>
+                </li>
+                <li class="prime-popup__section">
+                    <h3 class="prime-popup__subtitle">Золотой уровень</h3>
+                    <ul class="prime-popup__list">
+                    <li class="prime-popup__list-item">Кешбэк: 16%</li>
+                    <li class="prime-popup__list-item">Лимит накопления: 100 000 бонусов</li>
+                    <li class="prime-popup__list-item">Привилегии: приоритетное обслуживание и эксклюзивные предложения.</li>
+                    </ul>
+                </li>
+                <li class="prime-popup__section">
+                    <h3 class="prime-popup__subtitle">Платиновый уровень</h3>
+                    <ul class="prime-popup__list">
+                        <li class="prime-popup__list-item">Кешбэк: 20%</li>
+                        <li class="prime-popup__list-item">Лимит накопления: 150 000 бонусов</li>
+                        <li class="prime-popup__list-item">
+                            Максимальный набор преимуществ: персональный менеджер, индивидуальные предложения и повышенный кешбэк.
+                        </li>
+                    </ul>
+                </li>
+                <li class="prime-popup__section">
+                    <h3 class="prime-popup__subtitle">Как работают уровни?</h3>
+                    <p class="prime-popup__text">
+                        Переход на следующий уровень происходит автоматически — по мере накопления суммы покупок за год. Чем выше ваш уровень, тем больше кешбэк, выше лимит бонусов и шире набор привилегий.
+                    </p>
+                    <p class="prime-popup__text">
+                        И самое главное — все бонусы и уровни действуют сразу во всех трёх сетях: <b>MARWIN</b>, <b>МЕЛОМАН</b> и <b>Europharma</b>. Покупайте где удобно, копите бонусы быстрее и тратьте спокойно там, где нужно!
+                    </p>
+                </li>
+                <button type="button" class="prime-popup__button" data-popup-close-js>Понятно</button>
+            </ul>
+        </div> <!-- закрывающий prime-popup__content -->
+      </div> <!-- закрывающий prime-popup -->
+    </div>
+  </div>
+</div>
+
+    <script src="js/classes/PrimeTable.js"></script>
+    <!-- <script src="script.js"></script> -->
+
+ 
+
+</body>
+</html>
